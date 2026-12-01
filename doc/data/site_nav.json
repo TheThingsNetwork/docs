@@ -67,7 +67,7 @@
     "external": true
   },
   "auth": {
-    "login": "/get-started?login",
+    "login": "/login/",
     "signup": "/get-started",
     "console": "https://console.cloud.thethings.network/"
   },
