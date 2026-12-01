@@ -44,7 +44,7 @@ The Things Fundamentals exam is scored out of 100. You need a **70 or higher** t
 
 ## How Much Does The Exam Cost?
 
-The Things Certified Fundamentals exam fee is **25 Euro**. However, the exam is free for The Things Conference visitors and members of our Developer Success Program.
+The exam is free.
 
 ## Study Materials
 
@@ -60,13 +60,9 @@ To get one, visit [thethingsnetwork.org](https://thethingsnetwork.org) and click
 
 On the **Create an account** page, provide a username, your email address, and a password, and click on the **Create account** button. Once created, you will receive an email for activating your account.
 
-To take the exam, go to [The Things Certifications](https://www.thethingsnetwork.org/achievements/certificates/). Then choose your certification (The Things Certified Fundamentals) and click **Get this certificate**.
+To take the exam, go to [The Things Certified Fundamentals](https://www.thethingsnetwork.org/achievements/a/the-things-certified-fundamentals/) and click **Take the exam**. If you are not logged in yet, you are asked to log in with your The Things ID first.
 
-You will be redirected to the payment page if you are not a The Things Conference visitor or a member of our Developer Success Program. Here you can enter your payment details and make the payment for the exam.
-
-You will be redirected to the exam starting page. However, you can skip it and take the exam anytime.
-
-Once you finish answering questions, you can submit your answers by clicking on the **Finish now** button. You will receive the result immediately. If you have passed the exam, you will receive a link to download your certificate (in PDF format).
+The exam starts straight away. Your answers are saved as you go, and before you submit you can review them all on the **Review** step. You will receive the result immediately. If you have passed the exam, your certificate page is published and you can download your certificate as a PDF.
 
 {{< figure src="certificate.png" >}}
 
