@@ -5,7 +5,7 @@ videos:
  - https://youtu.be/ZsVhYiX4_6o
 description: "Learn about LoRaWAN: the secure messaging protocol used by The Things Network"
 # The page header (layouts/partials/docs/page-header.html): lede and buttons.
-lead: "**Welcome to The Things Fundamentals on LoRaWAN!** This series of chapters was created to prepare you for [**The Things Fundamentals certification**](https://www.thethingsnetwork.org/achievements). You'll learn all about LoRa® and LoRaWAN and suitable use cases, and afterwards you'll be ready to start developing your own LoRaWAN applications."
+lead: "**Welcome to The Things Fundamentals on LoRaWAN!** This series of chapters was created to prepare you for [**The Things Fundamentals certification**](https://www.thethingsnetwork.org/achievements/a/the-things-certified-fundamentals/). You'll learn all about LoRa® and LoRaWAN and suitable use cases, and afterwards you'll be ready to start developing your own LoRaWAN applications."
 actions:
  - label: Start chapter 1
    ref: what-is-lorawan
@@ -57,6 +57,8 @@ The chapters are designed to be paired with the following video by Johan Stokkin
 
 {{< feature title="The Things Certifications" image="certifications.png" alt="The Things Certification" href="https://www.thethingsnetwork.org/achievements/" button="Visit The Things Certification" >}}
 The Things Network developed a certification program, allowing you to officially certify your skills and knowledge around LoRaWAN. Once completed the The Things Fundamentals course, you are ready to take up The Things Fundamentals Certification.
+
+Before the exam, read [Preparing for The Things Certified Fundamentals]({{< ref "lorawan/preparing-certification" >}}): what the exam covers, how it is scored, and practice questions with their answers explained.
 {{< /feature >}}
 
 ## Additional Information
